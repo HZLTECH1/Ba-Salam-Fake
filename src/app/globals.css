@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #eef0e2;
+  --ink: #22301e;
+  --leaf: #2f5d3a;
+  --pomegranate: #b3263e;
+  --honey: #e7a21b;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--pomegranate);
+  outline-offset: 3px;
+}
